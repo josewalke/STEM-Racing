@@ -1,0 +1,74 @@
+---
+description: STEM-Racing project context — brand, archive, layout, reboot goals
+alwaysApply: true
+---
+
+# Project context — STEM Racing Spain
+
+Reboot de la web oficial **STEM Racing Spain** (MADCUP). Sitio de referencia actual: https://stemracing.es/
+
+## Qué es
+
+Competición educativa STEAM (9–19 años): equipos de 3–6 alumnos diseñan, fabrican y compiten con un monoplaza a escala propulsado por aire comprimido. Categorías: Primary, Entry, Development, Professional. Evaluación: escrutinio, carreras, portfolios, stand, presentación verbal.
+
+Organiza: **Fundación MADCUP**. Marca: **STEM RACING SPAIN**.
+
+## Layout del repo
+
+| Path | Rol |
+|------|-----|
+| `frontend/` | Sitio público (reboot) — vacío hasta decidir stack |
+| `backend/` | API / lógica servidor si hace falta |
+| `research/` | Archivo de la web actual (textos, HTML, media) |
+| `.cursor/` | Skills, rules, agents y checklists del proyecto |
+
+## Archivo de contenido (`research/`)
+
+Fuente de verdad del contenido actual hasta migrarlo:
+
+- `research/INVENTARIO.md` — mapa de páginas y media
+- `research/CONTENIDO-PRINCIPAL.md` — textos principales consolidados
+- `research/pages/*.md` — texto limpio por página
+- `research/pages/*.html` — HTML de contenido WP
+- `research/pages/live-html/` — HTML renderizado completo
+- `research/images/` — media library (~96 MB)
+- `research/images-manifest.json` / `pages-inventory.json`
+
+**No re-scrapees stemracing.es** salvo que el usuario pida actualizar el archivo. Usa `research/` primero.
+
+## Contacto / footer (datos vivos)
+
+- Email: contacto@stemracing.es / stemracing@madcup.es
+- Tel: (+34) 647 93 45 97
+- Redes: X, Instagram
+
+## Navegación objetivo (de la web actual)
+
+1. STEM Racing Spain  
+2. La competición → Desafío, Descargas, Inscríbete, Material, Calendario  
+3. Software  
+4. Centros de fabricación  
+5. Embajadores y Partners  
+6. Comunicación → Media, Prensa  
+7. Madcup Academy  
+8. Contacto  
+(+ legales: aviso, privacidad, cookies)
+
+## Diseño / marca
+
+- Identidad visual de STEM Racing Spain (logo SR, naranja/púrpura sobre fondo oscuro en la web actual).
+- En el reboot: marca hero-level, tipografía expresiva, hero full-bleed, sin clutter de dashboard.
+- No inventar un sistema visual genérico tipo purple-gradient AI; partir de la marca real y del archivo en `research/images/`.
+
+## Stack
+
+- **Frontend** (`frontend/`): Vite + React 19 + TypeScript + Tailwind 4 + React Router + Motion. Dev: `npm run dev` (puerto 5173). Alias `@/` → `src/`.
+- **Backend** (`backend/`): Node ESM + Express. Dev: `npm run dev` (puerto 4010). Vite proxy `/api` → backend.
+- **Deploy**: Netlify (`netlify.toml`, base `frontend`, publish `dist`). Plugin `@netlify/vite-plugin`.
+- Dirección visual: negro oficial + degradado STEM Racing `#312783 → #961b81 → #e6007e → #ed6d05 → #fcbc00` (ver `frontend/src/app/config/brand.ts`). Tipografía Barlow Condensed + Sora. Escuela F1 / escudería — usar siempre la paleta oficial, no inventar colores.
+
+## Do not touch casually
+
+- No borres `research/` sin pedirlo.
+- No publiques/despliegues salvo que el usuario lo autorice.
+- No commits salvo petición explícita.

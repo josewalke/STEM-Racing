@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.netlify/
+.taste-skill/
+*.log
+.vite/
+frontend/dist/
+backend/.env
+
+# Binarios / previews locales
+tools/bin/
+frontend/wrangler.preview.toml
+.wrangler/

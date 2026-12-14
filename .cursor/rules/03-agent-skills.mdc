@@ -1,0 +1,51 @@
+---
+description: Skills de ingeniería — solo en trabajo gordo (no en cada arreglo)
+alwaysApply: true
+---
+
+# Agent skills (flujo de ingeniería)
+
+Las skills mejoran features, rediseños y trabajo de riesgo. **No las leas en cada petición**: cada Read es un round-trip.
+
+Ubicación: `.cursor/skills/<nombre>/SKILL.md` (varias apuntan a `.agents/skills/` vía symlink). Si hay copia global, usa **solo la del repo**.
+
+## Fast path (por defecto)
+
+Sigue `01-core`, `02-project-context` y `AGENTS.md`. **No** abras ningún `SKILL.md` cuando:
+
+- El arreglo es local (un archivo o pocos, bug, copy, estilo, config).
+- Es un follow-up de la misma tarea.
+- El usuario ya indicó el archivo o el cambio es mecánico.
+
+## Cuándo SÍ leer la skill
+
+| Caso | Skill |
+|------|--------|
+| UI nueva / componente / sección (buscar refs 21st.dev) | `21st` |
+| Generar/iterar UI con 21st AI | `21st-ai` |
+| Publicar tema/tokens del proyecto a 21st | `21st-design-sync` |
+| Publicar/gestionar componentes en registro 21st | `21st-registry` |
+| Vídeo de producto / launch con 21st | `21st-video` |
+| Animaciones / backgrounds / efectos React Bits | `react-bits` (nunca inventar el código; fetch del registry) |
+| Rediseño o UI de calidad visual (anti-slop) | `design-taste-frontend` |
+| Página/feature multi-archivo | `incremental-implementation` (+ `frontend-ui-engineering` si es UI) |
+| Arquitectura UI, a11y, responsive, design system | `frontend-ui-engineering` |
+| Bug difícil / build roto | `debugging-and-error-recovery` |
+| Auth, secretos, input, datos personales | `security-and-hardening` |
+| CWV / lentitud / perf | `performance-optimization` |
+| QA visual en browser / DevTools | `browser-testing-with-devtools` |
+| SEO técnico / schema / AEO | `seo-aeo-best-practices` |
+| Auditoría SEO/GEO profunda | `seo-geo-optimization` |
+| Review combinada bug+calidad | `thermos` |
+| Solo bugs/security del diff | `thermo-nuclear-review` |
+| Solo mantenibilidad del diff | `thermo-nuclear-code-quality-review` |
+| Contenido/assets de la web antigua | `stemracing-content-archive` |
+
+Checklists en `.cursor/references/` solo si la tarea es grande.
+
+**Publicar / desplegar:** el usuario decide. Skills Netlify del entorno solo cuando pida deploy/config.
+
+## Notas de seguridad
+
+- `design-taste-frontend` y `browser-testing-with-devtools` vienen con avisos Snyk/agent-trust (MEDIUM/HIGH). Úsalas con criterio; no ejecutes scripts de la skill a ciegas sobre URLs arbitrarias.
+- `21st` / `21st-ai` pueden necesitar login (`npx @21st-dev/cli login`) o API key.

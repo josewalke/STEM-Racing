@@ -1,0 +1,47 @@
+---
+description: Frontend React/UI implementation standards
+globs: "**/*.{tsx,jsx,css,vue,svelte,astro}"
+alwaysApply: false
+---
+
+# Frontend
+
+Before creating a new component:
+
+1. Search for an existing reusable component.
+2. Search for existing styling patterns.
+3. Check existing hooks and utilities.
+
+Prefer composition over duplication.
+
+## Components
+
+- Clear responsibility per component.
+- Separate business logic from presentation when complexity justifies it.
+- Do not extract trivial components without clear benefit.
+- Avoid giant monolithic components and unnecessary state.
+- Derive values instead of storing duplicated state.
+
+## UI
+
+When modifying an existing interface:
+
+- Preserve the existing visual language (spacing, typography, colors, radius, interactions) unless asked otherwise.
+- Do not redesign unrelated parts of the page.
+- Maintain responsive behavior.
+- Avoid unnecessary layout shifts.
+- Brand pages: keep STEM Racing Spain identity strong; do not invent a new visual system.
+
+## State
+
+Prefer the smallest appropriate scope: local → shared → context/global.
+
+## Performance
+
+Do not add `useMemo` / `useCallback` automatically. Use memoization only with a concrete reason.
+
+Avoid unnecessary rerenders, duplicated API requests, and unnecessary effects.
+
+## Accessibility
+
+Semantic HTML, accessible names, keyboard navigation, visible focus, readable contrast, respect `prefers-reduced-motion`. Form errors must be announced accessibly.

@@ -1,0 +1,72 @@
+---
+description: Core engineering rules for STEM-Racing
+alwaysApply: true
+---
+
+# Core Engineering Rules
+
+## Latency
+
+Skip extra tool round-trips when the target file is already known. Skill-file reads are for discovery and large work, not for every edit.
+
+## Understand before editing
+
+Before changing code:
+
+1. Inspect the relevant implementation.
+2. Inspect directly related files.
+3. Understand how the feature currently works.
+4. Look for existing project patterns that solve similar problems.
+
+Do not assume how the repository works.
+
+## Minimal changes
+
+- Make the smallest coherent change that solves the task.
+- Do not modify unrelated files.
+- Do not perform unrelated refactors.
+- Preserve existing behavior unless explicitly requested otherwise.
+- Prefer extending existing code over creating parallel implementations.
+
+## Reuse first
+
+Before creating new code, search the repository for an existing implementation that can be reused or extended.
+
+## Architecture
+
+Respect the existing architecture. Avoid unnecessary layers and premature abstractions.
+
+## Scope
+
+Do not create documentation files, migration scripts, additional abstractions, compatibility layers, example files, or dependencies unless necessary for the requested task.
+
+## Proceed when clear
+
+When the requested task is clear, proceed with the implementation.
+
+Only stop for confirmation when:
+
+- the action is destructive
+- data could be lost
+- credentials/secrets are involved
+- there are multiple fundamentally different product decisions
+- the requested behavior is genuinely ambiguous
+
+## Never weaken safeguards
+
+Never fix a local problem by disabling TypeScript checks, ESLint rules, authentication, authorization, validation, tests, or security checks unless explicitly requested and justified.
+
+## Verification
+
+After editing:
+
+1. Inspect the diff.
+2. Check for errors.
+3. Run relevant tests/typecheck/lint/build if available.
+4. Fix problems introduced by the change.
+
+Never report verification as successful if it was not actually performed.
+
+## Communication
+
+Respond in Spanish unless the user writes in another language. UI copy follows the product language (Spanish by default for stemracing.es).

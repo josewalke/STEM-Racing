@@ -1,0 +1,682 @@
+[
+  {
+    "url": "https://stemracing.es/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg",
+    "local": "research/images/_extra-from-pages/close.svg",
+    "bytes": 1345
+  },
+  {
+    "url": "https://stemracing.es/wp-content/plugins/cookie-law-info/lite/frontend/images/revisit.svg",
+    "local": "research/images/_extra-from-pages/revisit.svg",
+    "bytes": 2339
+  },
+  {
+    "url": "https://stemracing.es/wp-content/themes/Divi/includes/builder/styles/images/preloader.gif",
+    "local": "research/images/_extra-from-pages/preloader.gif",
+    "bytes": 9427
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/CAD_fusion360.jpg",
+    "status": "already_have",
+    "name": "CAD_fusion360.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/CAM_fusion360.jpg",
+    "status": "already_have",
+    "name": "CAM_fusion360.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/CFD_AnsysDiscovery.jpg",
+    "status": "already_have",
+    "name": "CFD_AnsysDiscovery.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/CFD_AnsysFluent.jpg",
+    "status": "already_have",
+    "name": "CFD_AnsysFluent.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Embajadores_JoseSantos.jpg",
+    "status": "already_have",
+    "name": "Embajadores_JoseSantos.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Embajadores_LuciaZamora.jpg",
+    "status": "already_have",
+    "name": "Embajadores_LuciaZamora.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Embajadores_LuisIsasi.jpg",
+    "status": "already_have",
+    "name": "Embajadores_LuisIsasi.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Embajadores_PedroAlegre.jpg",
+    "status": "already_have",
+    "name": "Embajadores_PedroAlegre.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/IconoInstagram.png",
+    "status": "already_have",
+    "name": "IconoInstagram.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/IconoX.png",
+    "status": "already_have",
+    "name": "IconoX.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/IconoYoutube.png",
+    "status": "already_have",
+    "name": "IconoYoutube.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/ImgNoDisponible.jpg",
+    "status": "already_have",
+    "name": "ImgNoDisponible.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/LOGO_4FourStem.jpg",
+    "status": "already_have",
+    "name": "LOGO_4FourStem.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/LOGO_COGITIM.jpg",
+    "status": "already_have",
+    "name": "LOGO_COGITIM.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/LOGO_MadridRuralLab.jpg",
+    "status": "already_have",
+    "name": "LOGO_MadridRuralLab.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/LOGO_UC3M_UniversidadCarlosIIIMadrid.jpg",
+    "status": "already_have",
+    "name": "LOGO_UC3M_UniversidadCarlosIIIMadrid.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Galeria_FinalesNacionales2025.jpg",
+    "status": "already_have",
+    "name": "Media_Galeria_FinalesNacionales2025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Galeria_FinalesRegionalesCAM2025.jpg",
+    "status": "already_have",
+    "name": "Media_Galeria_FinalesRegionalesCAM2025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Video_EntrevistaAtonioLobato.jpg",
+    "status": "already_have",
+    "name": "Media_Video_EntrevistaAtonioLobato.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Video_EntrevistaPedroMartinezdelaRosa.jpg",
+    "status": "already_have",
+    "name": "Media_Video_EntrevistaPedroMartinezdelaRosa.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Video_FinalesNacionale2025.jpg",
+    "status": "already_have",
+    "name": "Media_Video_FinalesNacionale2025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Media_Video_ResumenRegionalesCAM2025.jpg",
+    "status": "already_have",
+    "name": "Media_Video_ResumenRegionalesCAM2025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_ComunidadMadrid_20052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_ComunidadMadrid_20052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_Educa2Madrid_21052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_Educa2Madrid_21052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_LaVanguardia_20052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_LaVanguardia_20052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_MadridActual_202052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_MadridActual_202052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_Marca_10072025.jpg",
+    "status": "already_have",
+    "name": "Prensa_Marca_10072025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_Marca_20052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_Marca_20052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/Prensa_eldiariodemadrid_20052025.jpg",
+    "status": "already_have",
+    "name": "Prensa_eldiariodemadrid_20052025.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/STEM-Racing-Shapes_Blue-Green-RGB.png",
+    "status": "already_have",
+    "name": "STEM-Racing-Shapes_Blue-Green-RGB.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/STEM-Racing-Shapes_Blue-RGB.png",
+    "status": "already_have",
+    "name": "STEM-Racing-Shapes_Blue-RGB.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/STEM-Racing-Shapes_Pink-RGB.png",
+    "status": "already_have",
+    "name": "STEM-Racing-Shapes_Pink-RGB.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/STEM-Racing-Shapes_Yellow-RGB.png",
+    "status": "already_have",
+    "name": "STEM-Racing-Shapes_Yellow-RGB.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/StemRacingSpain_VideoHome.mp4",
+    "status": "already_have",
+    "name": "StemRacingSpain_VideoHome.mp4"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/StemRacingTM_Spain_Cabecera.png",
+    "status": "already_have",
+    "name": "StemRacingTM_Spain_Cabecera.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/StemRacing_Home1.jpg",
+    "status": "already_have",
+    "name": "StemRacing_Home1.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/StemRacing_Home2.jpg",
+    "status": "already_have",
+    "name": "StemRacing_Home2.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/StemRacing_HomeMadcup.jpg",
+    "status": "already_have",
+    "name": "StemRacing_HomeMadcup.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/cropped-StemRacingSpainSignifier_ICON-180x180.png",
+    "local": "research/images/_extra-from-pages/cropped-StemRacingSpainSignifier_ICON-180x180.png",
+    "bytes": 6284
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/cropped-StemRacingSpainSignifier_ICON-192x192.png",
+    "local": "research/images/_extra-from-pages/cropped-StemRacingSpainSignifier_ICON-192x192.png",
+    "bytes": 6571
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/07/cropped-StemRacingSpainSignifier_ICON-32x32.png",
+    "local": "research/images/_extra-from-pages/cropped-StemRacingSpainSignifier_ICON-32x32.png",
+    "bytes": 2579
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/09/PMI-25-Project-Managment-Guide.jpg",
+    "status": "already_have",
+    "name": "PMI-25-Project-Managment-Guide.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/09/PMI-25-Project-Managment-Guide.pdf",
+    "status": "already_have",
+    "name": "PMI-25-Project-Managment-Guide.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/12/Firma_TXM-STEMRacingSpain.jpeg",
+    "status": "already_have",
+    "name": "Firma_TXM-STEMRacingSpain.jpeg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/12/TXM-se-convierte-en-Industrial-Partner-de-STEM-Racing-Spain-tras-la-firma-oficial-del-acuerdo.pdf",
+    "status": "already_have",
+    "name": "TXM-se-convierte-en-Industrial-Partner-de-STEM-Racing-Spain-tras-la-firma-oficial-del-acuerdo.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2025/12/TXM.jpg",
+    "status": "already_have",
+    "name": "TXM.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/02/Embajadores_PabloHerranzVazquez.jpg",
+    "status": "already_have",
+    "name": "Embajadores_PabloHerranzVazquez.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/02/Fundacion-RACE-y-STEM-Racing-Spain-firman-un-acuerdo-de-colaboracion-para-impulsar-el-talento-STEM-en-el-motorsport.pdf",
+    "status": "already_have",
+    "name": "Fundacion-RACE-y-STEM-Racing-Spain-firman-un-acuerdo-de-colaboracion-para-impulsar-el-talento-STEM-en-el-motorsport.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/02/FundacionRACE_STEMRacingSpainFirmaAcuerdo.jpg",
+    "status": "already_have",
+    "name": "FundacionRACE_STEMRacingSpainFirmaAcuerdo.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/02/STEMRACING_Faldon_11022026.jpg",
+    "status": "already_have",
+    "name": "STEMRACING_Faldon_11022026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_AYTOMALAGAPOLODIGITAL.png",
+    "status": "already_have",
+    "name": "LOGO_AYTOMALAGAPOLODIGITAL.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_AyuntamientodeJerez.png",
+    "status": "already_have",
+    "name": "LOGO_AyuntamientodeJerez.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_Cinesa.png",
+    "status": "already_have",
+    "name": "LOGO_Cinesa.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_CircuitdeCatalunya.png",
+    "status": "already_have",
+    "name": "LOGO_CircuitdeCatalunya.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_ComunidaddeMadrid.png",
+    "status": "already_have",
+    "name": "LOGO_ComunidaddeMadrid.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_FederacionAndaluzadeAutomovilismo.png",
+    "status": "already_have",
+    "name": "LOGO_FederacionAndaluzadeAutomovilismo.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_FundacionGESTAMP.png",
+    "status": "already_have",
+    "name": "LOGO_FundacionGESTAMP.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_JaramaRACE.png",
+    "status": "already_have",
+    "name": "LOGO_JaramaRACE.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_JuntadeAndalucia.png",
+    "status": "already_have",
+    "name": "LOGO_JuntadeAndalucia.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_ONUTurismo.png",
+    "status": "already_have",
+    "name": "LOGO_ONUTurismo.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_RACEFundacion.png",
+    "status": "already_have",
+    "name": "LOGO_RACEFundacion.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_SEKEducationGroup.png",
+    "status": "already_have",
+    "name": "LOGO_SEKEducationGroup.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_SPORTSSUMMITMADRID.png",
+    "status": "already_have",
+    "name": "LOGO_SPORTSSUMMITMADRID.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/LOGO_UCA.png",
+    "status": "already_have",
+    "name": "LOGO_UCA.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/StemRacing_NDP_11032026.jpeg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_11032026.jpeg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/03/StemRacing_NDP_11032026.pdf",
+    "status": "already_have",
+    "name": "StemRacing_NDP_11032026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/LOGO_UniversidadEuropea.png",
+    "status": "already_have",
+    "name": "LOGO_UniversidadEuropea.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_1.jpg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_1.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_2.jpg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_2.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_3.jpg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_3.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_4.jpg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_4.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_JornadadepruebasCastellolI.pdf",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_JornadadepruebasCastellolI.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_JornadadepruebasMADRID.pdf",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_JornadadepruebasMADRID.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_JornadadepruebasSTEMANDALUCIA.pdf",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_JornadadepruebasSTEMANDALUCIA.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/04/StemRacing_NDP_22042026_NdPPresentaciOnSTEMRacingAndalucia.pdf",
+    "status": "already_have",
+    "name": "StemRacing_NDP_22042026_NdPPresentaciOnSTEMRacingAndalucia.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/26_04_28_STEM_194.jpg",
+    "status": "already_have",
+    "name": "26_04_28_STEM_194.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/NDP-Finales-regionales-ANDALUCIA-2026.pdf",
+    "status": "already_have",
+    "name": "NDP-Finales-regionales-ANDALUCIA-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/NDP-Finales-regionales-ANDALUCIA.jpeg",
+    "status": "already_have",
+    "name": "NDP-Finales-regionales-ANDALUCIA.jpeg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/NdP-STEM-Racing-Spain-FINALES-REGIONALES-MADRID.pdf",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-FINALES-REGIONALES-MADRID.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/STEM-Racing-Spain-y-la-Universidad-Europea-de-Madrid-unen-fuerzas-para-impulsar-el-talento-STEAM.pdf",
+    "status": "already_have",
+    "name": "STEM-Racing-Spain-y-la-Universidad-Europea-de-Madrid-unen-fuerzas-para-impulsar-el-talento-STEAM.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/05/StemRacing_NDP_04052026.jpg",
+    "status": "already_have",
+    "name": "StemRacing_NDP_04052026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2017_Desafio_ImgTop.jpg",
+    "status": "already_have",
+    "name": "Competicion_2017_Desafio_ImgTop.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgCarreras.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgCarreras.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgEscrutinio.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgEscrutinio.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgPortfolioEmpresa.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgPortfolioEmpresa.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgPortfoliotecnico.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgPortfoliotecnico.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgPresentacionVerbal.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgPresentacionVerbal.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgQuien01.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgQuien01.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgQuien02.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgQuien02.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgQuien03.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgQuien03.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgQuien04.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgQuien04.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Desafio_ImgStandPromocional.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Desafio_ImgStandPromocional.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/Competicion_2027_Material.jpg",
+    "status": "already_have",
+    "name": "Competicion_2027_Material.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/IconoFacebook.png",
+    "status": "already_have",
+    "name": "IconoFacebook.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/IconoLinkedin.png",
+    "status": "already_have",
+    "name": "IconoLinkedin.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/LOGO_AutoHebdoSport.jpg",
+    "status": "already_have",
+    "name": "LOGO_AutoHebdoSport.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/LOGO_EFE.png",
+    "status": "already_have",
+    "name": "LOGO_EFE.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/LOGO_RadioMARCA.png",
+    "status": "already_have",
+    "name": "LOGO_RadioMARCA.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/LOGO_Telemadrid.png",
+    "status": "already_have",
+    "name": "LOGO_Telemadrid.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.jpg",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.pdf",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.jpg",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.pdf",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.jpg",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.pdf",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.jpg",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.pdf",
+    "status": "already_have",
+    "name": "NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/NdeP-STEM-Quinta-plaza-STEM-RACING-SPAIN-2026.pdf",
+    "status": "already_have",
+    "name": "NdeP-STEM-Quinta-plaza-STEM-RACING-SPAIN-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/QueEsStemRacingSpain_2027_Img01.jpg",
+    "status": "already_have",
+    "name": "QueEsStemRacingSpain_2027_Img01.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/RJT3578-1.jpg",
+    "status": "already_have",
+    "name": "RJT3578-1.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/StemRacing_2027_Home1.jpg",
+    "status": "already_have",
+    "name": "StemRacing_2027_Home1.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/08/StemRacing_2027_Home2.jpg",
+    "status": "already_have",
+    "name": "StemRacing_2027_Home2.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Dev-Tech-Cover-Spain.png",
+    "status": "already_have",
+    "name": "Dev-Tech-Cover-Spain.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Entry-Class-Cover-Spain-ORIGINAL.jpg",
+    "status": "already_have",
+    "name": "Entry-Class-Cover-Spain-ORIGINAL.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Guidebook-2026-2027-PRIMARY.pdf",
+    "status": "already_have",
+    "name": "Guidebook-2026-2027-PRIMARY.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Guidebook-2026-2027-PRIMARY.png",
+    "status": "already_have",
+    "name": "Guidebook-2026-2027-PRIMARY.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/LOGO_Ansys.png",
+    "status": "already_have",
+    "name": "LOGO_Ansys.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/LOGO_Autodesk.png",
+    "status": "already_have",
+    "name": "LOGO_Autodesk.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/LOGO_Denford.png",
+    "status": "already_have",
+    "name": "LOGO_Denford.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/LOGO_EducationalFoundation.png",
+    "status": "already_have",
+    "name": "LOGO_EducationalFoundation.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/NdP-Madrid-Tech-Summit-2026.jpg",
+    "status": "already_have",
+    "name": "NdP-Madrid-Tech-Summit-2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/NdP-Madrid-Tech-Summit-2026.pdf",
+    "status": "already_have",
+    "name": "NdP-Madrid-Tech-Summit-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Pro-Dev-Competition-Cover.jpg",
+    "status": "already_have",
+    "name": "Pro-Dev-Competition-Cover.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/Pro-Tech-Regs-Cover-Spain.png",
+    "status": "already_have",
+    "name": "Pro-Tech-Regs-Cover-Spain.png"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/STEM-Racing-Competition-Regulations-2026-2027-DEV-PRO.pdf",
+    "status": "already_have",
+    "name": "STEM-Racing-Competition-Regulations-2026-2027-DEV-PRO.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/STEM-Racing-Development-Technical-Regulations-2026-2027-ES.pdf",
+    "status": "already_have",
+    "name": "STEM-Racing-Development-Technical-Regulations-2026-2027-ES.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/STEM-Racing-Entry-Competition-Guidebook-2026-2027.pdf",
+    "status": "already_have",
+    "name": "STEM-Racing-Entry-Competition-Guidebook-2026-2027.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/09/STEM-Racing-Professional-Technical-Regulations-2026-2027.pdf",
+    "status": "already_have",
+    "name": "STEM-Racing-Professional-Technical-Regulations-2026-2027.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/10/Embajadores_DiegoAngelBenitoNunez.jpg",
+    "status": "already_have",
+    "name": "Embajadores_DiegoAngelBenitoNunez.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/10/NdP-Finales-Mundiales-STEM-2026.jpg",
+    "status": "already_have",
+    "name": "NdP-Finales-Mundiales-STEM-2026.jpg"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/10/NdP-Finales-Mundiales-STEM-2026.pdf",
+    "status": "already_have",
+    "name": "NdP-Finales-Mundiales-STEM-2026.pdf"
+  },
+  {
+    "url": "https://stemracing.es/wp-content/uploads/2026/11/LOGO_RACC.png",
+    "status": "already_have",
+    "name": "LOGO_RACC.png"
+  },
+  {
+    "url": "https://www.boe.es/doue/2016/119/L00001-00088.pdf",
+    "local": "research/assets/L00001-00088.pdf",
+    "bytes": 1024768
+  }
+]

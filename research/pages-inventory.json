@@ -1,0 +1,227 @@
+[
+  {
+    "id": 2806,
+    "slug": "calendario",
+    "title": "CALENDARIO",
+    "url": "https://stemracing.es/calendario/",
+    "modified": "2026-08-31T11:55:51",
+    "chars": 22513,
+    "has_content": true
+  },
+  {
+    "id": 2523,
+    "slug": "stem_frm_gral",
+    "title": "STEM_FRM_GRAL",
+    "url": "https://stemracing.es/stem_frm_gral/",
+    "modified": "2026-03-31T18:12:01",
+    "chars": 718,
+    "has_content": true
+  },
+  {
+    "id": 1851,
+    "slug": "tienda",
+    "title": "Tienda",
+    "url": "https://stemracing.es/tienda/",
+    "modified": "2025-07-30T14:20:32",
+    "chars": 18,
+    "has_content": true
+  },
+  {
+    "id": 1849,
+    "slug": "panel-de-clientes",
+    "title": "Panel",
+    "url": "https://stemracing.es/panel-de-clientes/",
+    "modified": "2025-07-30T14:20:32",
+    "chars": 0,
+    "has_content": false
+  },
+  {
+    "id": 1848,
+    "slug": "pago",
+    "title": "Pago",
+    "url": "https://stemracing.es/pago/",
+    "modified": "2025-07-30T14:20:32",
+    "chars": 0,
+    "has_content": false
+  },
+  {
+    "id": 1754,
+    "slug": "prensa",
+    "title": "PRENSA",
+    "url": "https://stemracing.es/prensa/",
+    "modified": "2026-10-09T11:35:03",
+    "chars": 3339,
+    "has_content": true
+  },
+  {
+    "id": 1749,
+    "slug": "embajadores",
+    "title": "EMBAJADORES",
+    "url": "https://stemracing.es/embajadores/",
+    "modified": "2026-10-15T13:46:38",
+    "chars": 12334,
+    "has_content": true
+  },
+  {
+    "id": 1561,
+    "slug": "avisolegal",
+    "title": "Aviso Legal",
+    "url": "https://stemracing.es/avisolegal/",
+    "modified": "2025-08-01T12:35:49",
+    "chars": 697,
+    "has_content": true
+  },
+  {
+    "id": 1287,
+    "slug": "trabajo",
+    "title": "TRABAJO",
+    "url": "https://stemracing.es/trabajo/",
+    "modified": "2026-03-11T17:04:45",
+    "chars": 0,
+    "has_content": false
+  },
+  {
+    "id": 89,
+    "slug": "politicadecookies",
+    "title": "Política de Cookies",
+    "url": "https://stemracing.es/politicadecookies/",
+    "modified": "2025-08-01T12:37:54",
+    "chars": 4353,
+    "has_content": true
+  },
+  {
+    "id": 86,
+    "slug": "contacto",
+    "title": "CONTACTO",
+    "url": "https://stemracing.es/contacto/",
+    "modified": "2026-09-01T08:56:00",
+    "chars": 446,
+    "has_content": true
+  },
+  {
+    "id": 83,
+    "slug": "madcupacademy",
+    "title": "MADCUP ACADEMY",
+    "url": "https://stemracing.es/madcupacademy/",
+    "modified": "2026-12-01T14:44:53",
+    "chars": 544,
+    "has_content": true
+  },
+  {
+    "id": 80,
+    "slug": "partners",
+    "title": "PARTNERS",
+    "url": "https://stemracing.es/partners/",
+    "modified": "2026-11-26T11:40:17",
+    "chars": 728,
+    "has_content": true
+  },
+  {
+    "id": 77,
+    "slug": "media",
+    "title": "MEDIA",
+    "url": "https://stemracing.es/media/",
+    "modified": "2026-10-09T11:51:56",
+    "chars": 1822,
+    "has_content": true
+  },
+  {
+    "id": 74,
+    "slug": "centrosdefabricacion",
+    "title": "CENTROS DE FABRICACIÓN",
+    "url": "https://stemracing.es/centrosdefabricacion/",
+    "modified": "2026-08-31T11:56:18",
+    "chars": 337,
+    "has_content": true
+  },
+  {
+    "id": 65,
+    "slug": "software",
+    "title": "SOFTWARE",
+    "url": "https://stemracing.es/software/",
+    "modified": "2026-08-31T12:00:56",
+    "chars": 1452,
+    "has_content": true
+  },
+  {
+    "id": 67,
+    "slug": "material",
+    "title": "MATERIAL",
+    "url": "https://stemracing.es/material/",
+    "modified": "2026-10-02T14:05:06",
+    "chars": 445,
+    "has_content": true
+  },
+  {
+    "id": 63,
+    "slug": "inscribete",
+    "title": "INSCRÍBETE",
+    "url": "https://stemracing.es/inscribete/",
+    "modified": "2026-10-26T09:25:23",
+    "chars": 208,
+    "has_content": true
+  },
+  {
+    "id": 61,
+    "slug": "descargas",
+    "title": "DESCARGAS",
+    "url": "https://stemracing.es/descargas/",
+    "modified": "2026-09-07T16:26:03",
+    "chars": 878,
+    "has_content": true
+  },
+  {
+    "id": 56,
+    "slug": "eldesafiostemracing",
+    "title": "EL DESAFÍO STEM RACING",
+    "url": "https://stemracing.es/eldesafiostemracing/",
+    "modified": "2026-08-31T11:54:53",
+    "chars": 4879,
+    "has_content": true
+  },
+  {
+    "id": 52,
+    "slug": "stemracingspain",
+    "title": "STEM RACING SPAIN",
+    "url": "https://stemracing.es/stemracingspain/",
+    "modified": "2026-08-31T11:53:58",
+    "chars": 2219,
+    "has_content": true
+  },
+  {
+    "id": 39,
+    "slug": "homeprovisional",
+    "title": "HOMEPROVISIONAL",
+    "url": "https://stemracing.es/homeprovisional/",
+    "modified": "2025-08-01T12:38:07",
+    "chars": 584,
+    "has_content": true
+  },
+  {
+    "id": 7,
+    "slug": "home",
+    "title": "Home",
+    "url": "https://stemracing.es/",
+    "modified": "2026-08-31T12:05:09",
+    "chars": 857,
+    "has_content": true
+  },
+  {
+    "id": 3,
+    "slug": "politicadeprivacidad",
+    "title": "Política de privacidad",
+    "url": "https://stemracing.es/politicadeprivacidad/",
+    "modified": "2025-08-01T12:41:07",
+    "chars": 31296,
+    "has_content": true
+  },
+  {
+    "id": 2,
+    "slug": "pagina-ejemplo",
+    "title": "Página de ejemplo",
+    "url": "https://stemracing.es/pagina-ejemplo/",
+    "modified": "2025-07-30T14:52:47",
+    "chars": 915,
+    "has_content": true
+  }
+]
