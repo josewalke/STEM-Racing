@@ -7,12 +7,13 @@ import {
   useGLTF,
 } from "@react-three/drei";
 import { Group, MathUtils, Mesh, Vector3 } from "three";
+import { assetUrl } from "../lib/asset";
 
 /**
  * Monoplaza F1 profesional (SF-25 base, CC BY 4.0 — Abu Saif / Sketchfab),
  * retinteado a paleta STEM Racing Spain.
  */
-const MODEL_URL = "/models/stem-racing-f1.glb?v=6";
+const MODEL_URL = assetUrl("/models/stem-racing-f1.glb?v=6");
 
 // Cada recorrido se expresa en los ejes del modelo: X lateral, Y altura, Z morro.
 function slide(start: number, duration: number, x: number, y: number, z: number) {

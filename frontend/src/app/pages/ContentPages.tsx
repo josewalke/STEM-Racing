@@ -2,6 +2,7 @@ import { Questions, Registration } from "../components/Participation";
 import { Link, useSearchParams } from "react-router";
 import { PageHero } from "../components/PageHero";
 import { CardGrid, LinkList, Prose, Section } from "../components/ContentBlocks";
+import { assetUrl } from "../lib/asset";
 import {
   academy,
   calendario,
@@ -24,7 +25,7 @@ export function StemRacingSpainPage() {
         eyebrow="STEM Racing Spain"
         title={stemRacingSpain.title}
         summary={stemRacingSpain.summary}
-        image="/media/que-es.jpg"
+        image={assetUrl("/media/que-es.jpg")}
       />
       <Section title="Qué es">
         <Prose>
@@ -80,7 +81,7 @@ export function DesafioPage() {
         eyebrow="La competición"
         title={desafio.title}
         summary={desafio.summary}
-        image="/media/desafio-top.jpg"
+        image={assetUrl("/media/desafio-top.jpg")}
       />
       <Section title="Categorías">
         <label className="mb-4 flex flex-wrap items-center gap-4">
@@ -168,7 +169,7 @@ export function CalendarioPage() {
   const [stage, setStage] = useFilter("fase", calendario.groups.map(group => group.title));
   return (
     <>
-      <PageHero title={calendario.title} summary={calendario.summary} image="/media/finales-nacionales.jpg" />
+      <PageHero title={calendario.title} summary={calendario.summary} image={assetUrl("/media/finales-nacionales.jpg")} />
       <label className="edge flex flex-wrap items-center gap-4 pt-10">
         Fase de competición
         <select value={stage} onChange={e => setStage(e.target.value)} className="max-w-full border border-line bg-carbon-900 p-3">
@@ -214,7 +215,7 @@ export function SoftwarePage() {
 export function MaterialPage() {
   return (
     <>
-      <PageHero title={material.title} summary={material.summary} image="/media/carreras.jpg" />
+      <PageHero title={material.title} summary={material.summary} image={assetUrl("/media/carreras.jpg")} />
       <Section>
         <div className="grid items-start gap-9 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
           <div>
@@ -277,7 +278,7 @@ export function CentrosPage() {
 export function MediaPage() {
   return (
     <>
-      <PageHero title={media.title} summary={media.summary} image="/media/finales-nacionales.jpg" />
+      <PageHero title={media.title} summary={media.summary} image={assetUrl("/media/finales-nacionales.jpg")} />
       <div className="edge grid gap-8 py-10 lg:grid-cols-2">
         <section>
           <h2 className="mb-4 font-display text-3xl font-bold">Fotografías</h2>

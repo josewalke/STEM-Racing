@@ -1,3 +1,4 @@
+import { assetUrl } from "../lib/asset";
 import { TrackBackdrop } from "./TrackBackdrop";
 import { useState } from "react";
 import { Link } from "react-router";
@@ -5,27 +6,27 @@ import { inscribete, descargas } from "../data/content";
 
 const profiles = [
   {
-    label: "Estudiantes", image: "/media/que-es.jpg", title: "Forma tu escudería",
+    label: "Estudiantes", image: assetUrl("/media/que-es.jpg"), title: "Forma tu escudería",
     copy: "Puedes crear tu cuenta aunque todavía no tengas equipo. Reúne de 3 a 6 integrantes y repartid las tareas de diseño, fabricación y comunicación.",
     links: [["Crear mi cuenta", "/competicion/inscribete"], ["Ver las categorías", "/competicion/desafio"]],
   },
   {
-    label: "Docentes", image: "/media/home-1.jpg", title: "Lleva la competición al aula",
+    label: "Docentes", image: assetUrl("/media/home-1.jpg"), title: "Lleva la competición al aula",
     copy: "Crea tu cuenta de responsable, registra los equipos y gestiona a sus integrantes. Antes de planificar el curso, revisa el reglamento y las fechas.",
     links: [["Inscribir un equipo", "/competicion/inscribete"], ["Consultar el calendario", "/competicion/calendario"]],
   },
   {
-    label: "Familias", image: "/media/finales-nacionales.jpg", title: "Acompaña a tu equipo",
+    label: "Familias", image: assetUrl("/media/finales-nacionales.jpg"), title: "Acompaña a tu equipo",
     copy: "Cada estudiante necesita su propia cuenta. Consulta la documentación para tutores y pregunta a la organización por costes, plazos y desplazamientos.",
     links: [["Ver preguntas frecuentes", "/competicion/inscribete#preguntas"], ["Contactar", "/contacto"]],
   },
   {
-    label: "Equipos", image: "/media/home-2.jpg", title: "Prepara el monoplaza",
+    label: "Equipos", image: assetUrl("/media/home-2.jpg"), title: "Prepara el monoplaza",
     copy: "Descarga los archivos de diseño de tu categoría, comprueba los requisitos técnicos y localiza un centro de fabricación.",
     links: [["Ver descargas", "/competicion/descargas"], ["Buscar un centro", "/centros-de-fabricacion"]],
   },
   {
-    label: "Empresas", image: "/media/home-madcup.jpg", title: "Colabora con STEM Racing",
+    label: "Empresas", image: assetUrl("/media/home-madcup.jpg"), title: "Colabora con STEM Racing",
     copy: "Conoce a las entidades que participan en el programa y habla con la organización sobre propuestas de patrocinio o apoyo técnico.",
     links: [["Ver colaboradores", "/partners"], ["Presentar una propuesta", "/contacto"]],
   },

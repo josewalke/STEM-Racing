@@ -4,6 +4,7 @@ import { Link } from "react-router";
 import { motion, useReducedMotion } from "motion/react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Participation, Questions } from "../components/Participation";
+import { assetUrl } from "../lib/asset";
 
 const HeroCarAssembly = lazy(async () => ({
   default: (await import("../components/HeroCarAssembly")).HeroCarAssembly,
@@ -47,13 +48,13 @@ export function HomePage() {
               muted
               loop
               playsInline
-              poster="/media/hero-poster.jpg"
+              poster={assetUrl("/media/hero-poster.jpg")}
               preload="metadata"
             >
-              <source src="/media/intro.mp4" type="video/mp4" />
+              <source src={assetUrl("/media/intro.mp4")} type="video/mp4" />
             </video>
           ) : (
-            <img className="h-full w-full object-cover object-[68%_center]" src="/media/hero-poster.jpg" alt="" fetchPriority="high" />
+            <img className="h-full w-full object-cover object-[68%_center]" src={assetUrl("/media/hero-poster.jpg")} alt="" fetchPriority="high" />
           )}
           <div className="absolute inset-0 bg-[linear-gradient(100deg,rgba(0,0,0,0.88)_0%,rgba(0,0,0,0.62)_42%,rgba(0,0,0,0.28)_68%,rgba(0,0,0,0.45)_100%)]" />
           <div className="absolute inset-0 bg-black/35 lg:hidden" />
@@ -69,7 +70,7 @@ export function HomePage() {
             <div className="relative z-20 max-w-[40rem] xl:max-w-[46rem]">
               <motion.div {...enter(reduceMotion, 0)} className="flex items-center gap-3 md:gap-4">
                 <img
-                  src="/brand/mark.png"
+                  src={assetUrl("/brand/mark.png")}
                   alt=""
                   width={72}
                   height={72}
@@ -158,7 +159,7 @@ export function HomePage() {
 
       <section className="season-scene relative min-h-[70vh] overflow-hidden">
         <img
-          loading="lazy" src="/media/desafio-top.jpg"
+          loading="lazy" src={assetUrl("/media/desafio-top.jpg")}
           alt=""
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -189,7 +190,7 @@ export function HomePage() {
           className="group relative min-h-[320px] overflow-hidden border border-line"
         >
           <img
-            loading="lazy" src="/media/carreras.jpg"
+            loading="lazy" src={assetUrl("/media/carreras.jpg")}
             alt=""
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
@@ -204,7 +205,7 @@ export function HomePage() {
           className="group relative min-h-[320px] overflow-hidden border border-line"
         >
           <img
-            loading="lazy" src="/media/finales-nacionales.jpg"
+            loading="lazy" src={assetUrl("/media/finales-nacionales.jpg")}
             alt=""
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />

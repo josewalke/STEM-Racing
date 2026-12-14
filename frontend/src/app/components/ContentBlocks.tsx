@@ -62,14 +62,14 @@ export function LinkList({
           {item.external || item.href.startsWith("http") || item.href.startsWith("mailto:") ? (
             <a
               href={item.href}
-              download={item.href.startsWith("/recursos/") || undefined}
+              download={item.href.includes("/recursos/") || undefined}
               target={item.href.startsWith("http") ? "_blank" : undefined}
               rel={item.href.startsWith("http") ? "noreferrer" : undefined}
               className="flex items-center justify-between gap-4 px-4 py-4 text-sm text-white transition-colors hover:bg-white/5 hover:text-brand-gold md:text-base"
             >
               <span>{item.label}</span>
               <span aria-hidden className="text-brand-gold">
-                {item.href.startsWith("/recursos/") ? item.href.split(".").pop()?.toUpperCase() + " ↓" : "↗"}
+                {item.href.includes("/recursos/") ? item.href.split(".").pop()?.toUpperCase() + " ↓" : "↗"}
               </span>
             </a>
           ) : (

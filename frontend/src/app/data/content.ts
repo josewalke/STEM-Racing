@@ -1,4 +1,5 @@
 /** Contenido migrado desde stemracing.es (research/ archive). */
+import { assetUrl } from "../lib/asset";
 
 export const stemRacingSpain = {
   title: "STEM Racing Spain",
@@ -75,59 +76,59 @@ export const descargas = {
   title: "Descargas",
   summary: "Archivos CAD, regulaciones y documentos necesarios para participar en STEM Racing Spain.",
   cad: [
-    { label: "Entry Class", categories: ["entry"], href: "/recursos/2026/09/Entry-Class.zip" },
+    { label: "Entry Class", categories: ["entry"], href: assetUrl("/recursos/2026/09/Entry-Class.zip") },
     {
       label: "Development Class", categories: ["development"],
-      href: "/recursos/2026/09/Development-Class.zip",
+      href: assetUrl("/recursos/2026/09/Development-Class.zip"),
     },
     {
       label: "Professional Class", categories: ["professional"],
-      href: "/recursos/2026/09/Profesional-Class.zip",
+      href: assetUrl("/recursos/2026/09/Profesional-Class.zip"),
     },
-    { label: "Buje estándar", href: "/recursos/2025/12/Buje-Estandar.zip" },
-    { label: "Cartucho CO2", href: "/recursos/2025/12/Cartucho-CO2.zip" },
-    { label: "Eje estándar", href: "/recursos/2025/12/Eje-Estandar.zip" },
-    { label: "Rueda estándar", href: "/recursos/2025/12/Rueda-Estandar.zip" },
+    { label: "Buje estándar", href: assetUrl("/recursos/2025/12/Buje-Estandar.zip") },
+    { label: "Cartucho CO2", href: assetUrl("/recursos/2025/12/Cartucho-CO2.zip") },
+    { label: "Eje estándar", href: assetUrl("/recursos/2025/12/Eje-Estandar.zip") },
+    { label: "Rueda estándar", href: assetUrl("/recursos/2025/12/Rueda-Estandar.zip") },
     {
       label: "Model Block STEM Racing",
-      href: "/recursos/2025/12/Stock-STEM-Racing.zip",
+      href: assetUrl("/recursos/2025/12/Stock-STEM-Racing.zip"),
     },
-    { label: "Decals", href: "/recursos/2025/12/Decals.zip" },
+    { label: "Decals", href: assetUrl("/recursos/2025/12/Decals.zip") },
   ],
   regs: [
     {
       label: "PMI 25 Project Management Guide",
-      href: "/recursos/2025/09/PMI-25-Project-Managment-Guide.pdf",
+      href: assetUrl("/recursos/2025/09/PMI-25-Project-Managment-Guide.pdf"),
     },
     {
       label: "Competition Guidebook 2026-2027 PRIMARY", categories: ["primary"],
-      href: "/recursos/2026/09/Guidebook-2026-2027-PRIMARY.pdf",
+      href: assetUrl("/recursos/2026/09/Guidebook-2026-2027-PRIMARY.pdf"),
     },
     {
       label: "Competition Regulations 2026-2027 DEV PRO", categories: ["development", "professional"],
-      href: "/recursos/2026/09/STEM-Racing-Competition-Regulations-2026-2027-DEV-PRO.pdf",
+      href: assetUrl("/recursos/2026/09/STEM-Racing-Competition-Regulations-2026-2027-DEV-PRO.pdf"),
     },
     {
       label: "Development Technical Regulations 2026-2027", categories: ["development"],
-      href: "/recursos/2026/09/STEM-Racing-Development-Technical-Regulations-2026-2027-ES.pdf",
+      href: assetUrl("/recursos/2026/09/STEM-Racing-Development-Technical-Regulations-2026-2027-ES.pdf"),
     },
     {
       label: "Entry Competition Guidebook 2026-2027", categories: ["entry"],
-      href: "/recursos/2026/09/STEM-Racing-Entry-Competition-Guidebook-2026-2027.pdf",
+      href: assetUrl("/recursos/2026/09/STEM-Racing-Entry-Competition-Guidebook-2026-2027.pdf"),
     },
     {
       label: "Professional Class Tech Regs 2026-2027", categories: ["professional"],
-      href: "/recursos/2026/09/STEM-Racing-Professional-Technical-Regulations-2026-2027.pdf",
+      href: assetUrl("/recursos/2026/09/STEM-Racing-Professional-Technical-Regulations-2026-2027.pdf"),
     },
   ],
   tools: [
     {
       label: "2025 STEM Racing Scrutineering Set",
-      href: "/recursos/2025/09/uniqueingenieros_2025-stem-racing-scrutineering-set-1-dxf_2025-08-29_1807.zip",
+      href: assetUrl("/recursos/2025/09/uniqueingenieros_2025-stem-racing-scrutineering-set-1-dxf_2025-08-29_1807.zip"),
     },
     {
       label: "Consentimiento datos tutores legales",
-      href: "/recursos/2025/07/01-CONSENTIMIENTO-DATOS-TUTORES-LEGALES-.docx",
+      href: assetUrl("/recursos/2025/07/01-CONSENTIMIENTO-DATOS-TUTORES-LEGALES-.docx"),
     },
   ],
 };
@@ -249,7 +250,7 @@ export const embajadores = [
     role: "Profesor en la Universidad Carlos III de Madrid y asesor técnico de GT Sport",
     bio: "Luis combina las clases de ingeniería mecánica con más de 25 años en los circuitos. En GT Sport ha asesorado a los campeonatos GT y Euroformula Open.",
     story: "Su trabajo abarca tres facetas de una carrera. Como comisario técnico revisa el coche, como comisario deportivo evalúa lo que ocurre en pista y como director de carrera coordina la prueba. También ha dirigido el máster de Ingeniería de Competición de la Universidad Nebrija.",
-    image: "/media/embajadores/Embajadores_LuisIsasi.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_LuisIsasi.jpg"),
   },
   {
     name: "José Santos Pérez",
@@ -257,7 +258,7 @@ export const embajadores = [
     role: "Ingeniero de análisis de prestaciones en Porsche AG",
     bio: "José empezó analizando datos en Meycom. Pasó a trabajar a pie de pista en Campos Racing y llegó a la Fórmula 1 con Midland y McLaren, donde se ocupó de las comunicaciones.",
     story: "En las carreras de resistencia ha trabajado con prototipos de Epsilon Euskadi y Porsche, entre ellos el 919 Hybrid. Su especialidad es el análisis de suspensiones y frenos en las categorías LMP1 y LMDh.",
-    image: "/media/embajadores/Embajadores_JoseSantos.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_JoseSantos.jpg"),
   },
   {
     name: "Pedro Alegre López",
@@ -265,7 +266,7 @@ export const embajadores = [
     role: "Ingeniero industrial especializado en simulación de fluidos",
     bio: "En UAH Motorsport, el equipo de Formula Student de la Universidad de Alcalá, Pedro desarrolló el primer paquete aerodinámico del monoplaza. Diseñó los dos alerones, el fondo plano y el difusor.",
     story: "Para estudiar cómo fluye el aire alrededor del coche, combina el diseño en CATIA con simulaciones en OpenFOAM y ANSYS Fluent. En RGB Racing también ha preparado vehículos en el taller y ha dado apoyo en pista.",
-    image: "/media/embajadores/Embajadores_PedroAlegre.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_PedroAlegre.jpg"),
   },
   {
     name: "Lucía Zamora Gómez",
@@ -273,7 +274,7 @@ export const embajadores = [
     role: "Responsable de marketing y comunicación en ESADE Motor",
     bio: "Lucía formó parte del primer equipo español campeón de Professional Class en las finales nacionales. Representó a España en dos finales mundiales de STEM Racing, en Arabia Saudí y Singapur.",
     story: "En XISPA dirigió al equipo y en LumiNox se ocupó del desarrollo de negocio. En ESADE Motor ha trabajado en la promoción de eventos con marcas como Porsche y Ducati.",
-    image: "/media/embajadores/Embajadores_LuciaZamora.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_LuciaZamora.jpg"),
   },
   {
     name: "Pablo Herranz Vázquez",
@@ -281,7 +282,7 @@ export const embajadores = [
     role: "Jefe de equipo e ingeniero de diseño en Marrucho’s Racing Team",
     bio: "Pablo sigue cada pieza desde los primeros diseños hasta la fabricación del coche. Su equipo de Baiona quedó tercero de España en Development Class en 2025.",
     story: "En 2026, ya en Professional Class, el equipo recibió el premio Spirit of STEM Racing. En la final mundial de Singapur logró el segundo mejor tiempo de las clasificatorias y ganó el Community & Social Impact Award.",
-    image: "/media/embajadores/Embajadores_PabloHerranzVazquez.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_PabloHerranzVazquez.jpg"),
   },
   {
     name: "Diego Ángel Benito Núñez",
@@ -289,7 +290,7 @@ export const embajadores = [
     role: "Ingeniero mecánico especializado en análisis estructural",
     bio: "Diego empezó simulando la resistencia del chasis en el equipo FSUPV de Formula Student, en Valencia. En tres temporadas pasó de ingeniero de chasis a director técnico.",
     story: "Tras diseñar estructuras metálicas y de materiales compuestos para maquinaria de John Deere, se incorporó a la Red Bull Engineering Academy en 2025. En Red Bull Advanced Technologies ha analizado piezas del hiperdeportivo RB17.",
-    image: "/media/embajadores/Embajadores_DiegoAngelBenitoNunez.jpg",
+    image: assetUrl("/media/embajadores/Embajadores_DiegoAngelBenitoNunez.jpg"),
   },
 ];
 
@@ -336,43 +337,43 @@ export const prensa = {
   notes: [
     {
       label: "Finales mundiales STEM 2026 — OWLA y Marrucho’s Racing Team",
-      href: "/recursos/2026/10/NdP-Finales-Mundiales-STEM-2026.pdf",
+      href: assetUrl("/recursos/2026/10/NdP-Finales-Mundiales-STEM-2026.pdf"),
     },
     {
       label: "STEM Racing Spain en MADRING Tech Summit 2026",
-      href: "/recursos/2026/09/NdP-Madrid-Tech-Summit-2026.pdf",
+      href: assetUrl("/recursos/2026/09/NdP-Madrid-Tech-Summit-2026.pdf"),
     },
     {
       label: "Quinta plaza en las finales mundiales de Singapur",
-      href: "/recursos/2026/08/NdeP-STEM-Quinta-plaza-STEM-RACING-SPAIN-2026.pdf",
+      href: assetUrl("/recursos/2026/08/NdeP-STEM-Quinta-plaza-STEM-RACING-SPAIN-2026.pdf"),
     },
     {
       label: "Finales nacionales 2026 — cuatro equipos a Singapur",
-      href: "/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.pdf",
+      href: assetUrl("/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Nacionales-STEM-RACING-SPAIN-2026.pdf"),
     },
     {
       label: "Finales regionales Cataluña 2026",
-      href: "/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.pdf",
+      href: assetUrl("/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-CATALUNA2026.pdf"),
     },
     {
       label: "Finales regionales Andalucía 2026",
-      href: "/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.pdf",
+      href: assetUrl("/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-ANDALUCIA-2026.pdf"),
     },
     {
       label: "Finales regionales Madrid 2026",
-      href: "/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.pdf",
+      href: assetUrl("/recursos/2026/08/NdP-STEM-Racing-Spain-Finales-Regionales-MADRID-2026.pdf"),
     },
     {
       label: "Acuerdo con Universidad Europea de Madrid",
-      href: "/recursos/2026/05/STEM-Racing-Spain-y-la-Universidad-Europea-de-Madrid-unen-fuerzas-para-impulsar-el-talento-STEAM.pdf",
+      href: assetUrl("/recursos/2026/05/STEM-Racing-Spain-y-la-Universidad-Europea-de-Madrid-unen-fuerzas-para-impulsar-el-talento-STEAM.pdf"),
     },
     {
       label: "Acuerdo Fundación RACE y STEM Racing Spain",
-      href: "/recursos/2026/02/Fundacion-RACE-y-STEM-Racing-Spain-firman-un-acuerdo-de-colaboracion-para-impulsar-el-talento-STEM-en-el-motorsport.pdf",
+      href: assetUrl("/recursos/2026/02/Fundacion-RACE-y-STEM-Racing-Spain-firman-un-acuerdo-de-colaboracion-para-impulsar-el-talento-STEM-en-el-motorsport.pdf"),
     },
     {
       label: "TXM, Industrial Partner de STEM Racing Spain",
-      href: "/recursos/2025/12/TXM-se-convierte-en-Industrial-Partner-de-STEM-Racing-Spain-tras-la-firma-oficial-del-acuerdo.pdf",
+      href: assetUrl("/recursos/2025/12/TXM-se-convierte-en-Industrial-Partner-de-STEM-Racing-Spain-tras-la-firma-oficial-del-acuerdo.pdf"),
     },
   ],
 };

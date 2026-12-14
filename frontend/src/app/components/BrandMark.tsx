@@ -1,3 +1,5 @@
+import { assetUrl } from "../lib/asset";
+
 type BrandMarkProps = {
   className?: string;
   showWordmark?: boolean;
@@ -7,7 +9,7 @@ export function BrandMark({ className = "", showWordmark = true }: BrandMarkProp
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
       <img
-        src="/brand/mark.png"
+        src={assetUrl("/brand/mark.png")}
         alt=""
         width={48}
         height={48}
