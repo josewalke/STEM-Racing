@@ -25,49 +25,70 @@ export type NavItem = {
   children?: NavChild[];
 };
 
-/** Nav principal compacta (una línea, sin wrap) */
-export const primaryNav: NavItem[] = [
+export type NavLabelKey =
+  | "about"
+  | "competition"
+  | "challenge"
+  | "register"
+  | "calendar"
+  | "resources"
+  | "downloads"
+  | "software"
+  | "material"
+  | "centers"
+  | "partners"
+  | "ambassadors"
+  | "media"
+  | "press"
+  | "academy"
+  | "contact";
+
+type NavRouteChild = { labelKey: NavLabelKey; to: string };
+type NavRouteItem = {
+  labelKey: NavLabelKey;
+  to: string;
+  children?: NavRouteChild[];
+};
+
+/** Rutas del nav (labels vía i18n) */
+export const navStructure: NavRouteItem[] = [
   {
-    label: "Competición",
+    labelKey: "competition",
     to: "/competicion/desafio",
     children: [
-      { label: "El desafío", to: "/competicion/desafio" },
-      { label: "Cómo participar", to: "/competicion/inscribete" },
-      { label: "Calendario", to: "/competicion/calendario" },
+      { labelKey: "challenge", to: "/competicion/desafio" },
+      { labelKey: "register", to: "/competicion/inscribete" },
+      { labelKey: "calendar", to: "/competicion/calendario" },
     ],
   },
   {
-    label: "Recursos",
+    labelKey: "resources",
     to: "/competicion/descargas",
     children: [
-      { label: "Descargas", to: "/competicion/descargas" },
-      { label: "Software", to: "/software" },
-      { label: "Material", to: "/competicion/material" },
-      { label: "Centros de fabricación", to: "/centros-de-fabricacion" },
+      { labelKey: "downloads", to: "/competicion/descargas" },
+      { labelKey: "software", to: "/software" },
+      { labelKey: "material", to: "/competicion/material" },
+      { labelKey: "centers", to: "/centros-de-fabricacion" },
     ],
   },
   {
-    label: "Partners",
+    labelKey: "partners",
     to: "/partners",
     children: [
-      { label: "Embajadores", to: "/embajadores" },
-      { label: "Partners", to: "/partners" },
+      { labelKey: "ambassadors", to: "/embajadores" },
+      { labelKey: "partners", to: "/partners" },
     ],
   },
   {
-    label: "Media",
+    labelKey: "media",
     to: "/media",
     children: [
-      { label: "Media", to: "/media" },
-      { label: "Prensa", to: "/prensa" },
+      { labelKey: "media", to: "/media" },
+      { labelKey: "press", to: "/prensa" },
     ],
   },
-  { label: "Academy", to: "/madcup-academy" },
-  { label: "Contacto", to: "/contacto" },
+  { labelKey: "academy", to: "/madcup-academy" },
+  { labelKey: "contact", to: "/contacto" },
 ];
 
-/** Enlace aparte (no satura el rail) */
-export const aboutNav = {
-  label: "Qué es",
-  to: "/stem-racing-spain",
-} as const;
+export const aboutNavPath = "/stem-racing-spain";

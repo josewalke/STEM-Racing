@@ -1,10 +1,12 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import { BrandMark } from "./BrandMark";
-import { aboutNav, primaryNav, type NavItem } from "../config/site";
+import { LanguageSwitch } from "./LanguageSwitch";
+import type { NavItem } from "../config/site";
+import { useNav } from "../i18n/useNav";
 
 const navLinkBase =
-  "inline-flex h-11 items-center whitespace-nowrap px-2.5 font-display text-[0.95rem] font-bold tracking-[0.08em] transition-colors xl:px-3 xl:text-[1rem]";
+  "inline-flex h-11 items-center whitespace-nowrap px-2 font-display text-[0.9rem] font-bold tracking-[0.08em] transition-colors lg:px-2.5 lg:text-[0.95rem] xl:px-3 xl:text-[1rem]";
 
 function DesktopItem({ item }: { item: NavItem }) {
   const [open, setOpen] = useState(false);
@@ -56,7 +58,9 @@ function DesktopItem({ item }: { item: NavItem }) {
     <div
       ref={ref}
       className="relative"
-      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
     >
       <button
         type="button"
@@ -104,6 +108,8 @@ function DesktopItem({ item }: { item: NavItem }) {
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const { aboutNav, primaryNav, ui } = useNav();
+
   useEffect(() => {
     setOpen(false);
   }, [location.pathname]);
@@ -133,10 +139,10 @@ export function SiteHeader() {
 
   return (
     <header ref={header} className="sticky top-0 z-50 border-b border-line bg-black/95 backdrop-blur-xl">
-      <div className="edge flex h-[5.25rem] items-center gap-4 lg:gap-6">
+      <div className="edge flex h-[5.25rem] items-center gap-3 lg:gap-5">
         <Link
           to="/"
-          aria-label="STEM Racing Spain — inicio"
+          aria-label={ui.nav.homeAria}
           className="shrink-0"
           onClick={() => setOpen(false)}
         >
@@ -144,8 +150,8 @@ export function SiteHeader() {
         </Link>
 
         <nav
-          className="hidden min-w-0 flex-1 items-center justify-end gap-0.5 xl:flex"
-          aria-label="Principal"
+          className="hidden min-w-0 flex-1 items-center justify-end gap-0.5 lg:flex"
+          aria-label={ui.nav.main}
         >
           <NavLink
             to={aboutNav.to}
@@ -160,42 +166,47 @@ export function SiteHeader() {
           {primaryNav.map((item) => (
             <DesktopItem key={item.label} item={item} />
           ))}
+          <span className="mx-2 hidden h-5 w-px bg-white/20 xl:mx-3 xl:block" aria-hidden />
+          <LanguageSwitch className="hidden xl:inline-flex" />
         </nav>
 
-        <Link
-          to="/competicion/inscribete"
-          className="btn-brand hidden shrink-0 items-center px-5 py-3 font-display text-[0.95rem] font-bold tracking-[0.1em] transition-transform duration-200 hover:-translate-y-0.5 active:translate-y-0 xl:inline-flex"
-        >
-          Inscríbete
-        </Link>
-
-        <button
-          type="button"
-          className="ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center border border-line text-white xl:hidden"
-          aria-expanded={open}
-          ref={toggle}
-          aria-controls={open ? "mobile-nav" : undefined}
-          aria-label={open ? "Cerrar menú" : "Abrir menú"}
-          onClick={() => setOpen((v) => !v)}
-        >
-          <span className="sr-only">Menú</span>
-          <span className="flex w-5 flex-col gap-1.5" aria-hidden>
-            <span
-              className={`h-px bg-current transition ${open ? "translate-y-[7px] rotate-45" : ""}`}
-            />
-            <span className={`h-px bg-current transition ${open ? "opacity-0" : ""}`} />
-            <span
-              className={`h-px bg-current transition ${open ? "-translate-y-[7px] -rotate-45" : ""}`}
-            />
-          </span>
-        </button>
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 lg:ml-2">
+          <LanguageSwitch className="xl:hidden" />
+          <Link
+            to="/competicion/inscribete"
+            className="btn-brand inline-flex items-center px-3.5 py-2.5 font-display text-[0.85rem] font-bold tracking-[0.1em] transition-transform duration-200 hover:-translate-y-0.5 active:translate-y-0 sm:px-5 sm:py-3 sm:text-[0.95rem]"
+            onClick={() => setOpen(false)}
+          >
+            {ui.nav.cta}
+          </Link>
+          <button
+            type="button"
+            className="inline-flex h-11 w-11 items-center justify-center border border-line text-white lg:hidden"
+            aria-expanded={open}
+            ref={toggle}
+            aria-controls={open ? "mobile-nav" : undefined}
+            aria-label={open ? ui.nav.closeMenu : ui.nav.openMenu}
+            onClick={() => setOpen((v) => !v)}
+          >
+            <span className="sr-only">{ui.nav.menu}</span>
+            <span className="flex w-5 flex-col gap-1.5" aria-hidden>
+              <span
+                className={`h-px bg-current transition ${open ? "translate-y-[7px] rotate-45" : ""}`}
+              />
+              <span className={`h-px bg-current transition ${open ? "opacity-0" : ""}`} />
+              <span
+                className={`h-px bg-current transition ${open ? "-translate-y-[7px] -rotate-45" : ""}`}
+              />
+            </span>
+          </button>
+        </div>
       </div>
 
       {open ? (
-        <div id="mobile-nav" className="absolute inset-x-0 top-full border-t border-line bg-carbon-900 xl:hidden">
+        <div id="mobile-nav" className="absolute inset-x-0 top-full border-t border-line bg-carbon-900 lg:hidden">
           <nav
             className="edge flex max-h-[min(70vh,32rem)] flex-col overflow-y-auto py-3"
-            aria-label="Móvil"
+            aria-label={ui.nav.mobile}
           >
             <Link
               to={aboutNav.to}
@@ -229,13 +240,7 @@ export function SiteHeader() {
                 ) : null}
               </div>
             ))}
-            <Link
-              to="/competicion/inscribete"
-              className="btn-brand mt-4 inline-flex items-center justify-center px-5 py-3.5 font-display text-base font-bold tracking-[0.12em]"
-              onClick={() => setOpen(false)}
-            >
-              Inscríbete
-            </Link>
+            <LanguageSwitch variant="menu" className="mt-2 pb-2" />
           </nav>
         </div>
       ) : null}

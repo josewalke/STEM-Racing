@@ -1,13 +1,23 @@
 import { useRef } from "react";
 import { useInView } from "motion/react";
+import { useLocale } from "../i18n/LocaleProvider";
 
-const stages = [
-  ["Marzo", "Jornadas de pruebas"],
-  ["Abril y mayo", "Finales regionales"],
-  ["15–17 de junio", "Finales nacionales en Madrid"],
-];
+const stagesByLocale = {
+  es: [
+    ["Marzo", "Jornadas de pruebas"],
+    ["Abril y mayo", "Finales regionales"],
+    ["15–17 de junio", "Finales nacionales en Madrid"],
+  ],
+  en: [
+    ["March", "Test days"],
+    ["April & May", "Regional finals"],
+    ["15–17 June", "National finals in Madrid"],
+  ],
+} as const;
 
 export function SeasonTimeline() {
+  const { locale } = useLocale();
+  const stages = stagesByLocale[locale];
   const timeline = useRef<HTMLOListElement>(null);
   const started = useInView(timeline, { once: true, amount: 0.35 });
 

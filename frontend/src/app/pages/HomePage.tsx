@@ -1,20 +1,31 @@
 import { PartnerStrip } from "../components/PartnerStrip";
+import { RotatingSpotlight } from "../components/RotatingSpotlight";
 import { SeasonTimeline } from "../components/SeasonTimeline";
 import { Link } from "react-router";
 import { motion, useReducedMotion } from "motion/react";
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { Participation, Questions } from "../components/Participation";
 import { assetUrl } from "../lib/asset";
+import { useLocale } from "../i18n/LocaleProvider";
+import { getUi } from "../i18n/ui";
+
+const desafioImages = [
+  "/media/home-desafio-1.jpg",
+  "/media/home-desafio-2.jpg",
+  "/media/home-desafio-3.jpg",
+  "/media/home-desafio-4.jpg",
+] as const;
+
+const mediaImages = [
+  "/media/home-media-1.jpg",
+  "/media/home-media-2.jpg",
+  "/media/home-media-3.jpg",
+  "/media/home-media-4.jpg",
+] as const;
 
 const HeroCarAssembly = lazy(async () => ({
   default: (await import("../components/HeroCarAssembly")).HeroCarAssembly,
 }));
-
-const seasonStats = [
-  { value: "9–19", label: "Edad" },
-  { value: "3–6", label: "Integrantes" },
-  { value: "2027", label: "Temporada" },
-] as const;
 
 const enter = (reduceMotion: boolean | null, delay = 0) =>
   reduceMotion
@@ -26,6 +37,17 @@ const enter = (reduceMotion: boolean | null, delay = 0) =>
       };
 
 export function HomePage() {
+  const { locale } = useLocale();
+  const ui = getUi(locale);
+  const seasonStats = useMemo(
+    () =>
+      [
+        { value: "9–19", label: ui.home.age },
+        { value: "3–6", label: ui.home.members },
+        { value: "26–27", label: ui.home.seasonLabel },
+      ] as const,
+    [ui.home.age, ui.home.members, ui.home.seasonLabel],
+  );
   const reduceMotion = useReducedMotion();
   const [desktop, setDesktop] = useState(false);
   useEffect(() => {
@@ -68,38 +90,27 @@ export function HomePage() {
           >
             {/* Izquierda: titular + CTAs */}
             <div className="relative z-20 max-w-[40rem] xl:max-w-[46rem]">
-              <motion.div {...enter(reduceMotion, 0)} className="flex items-center gap-3 md:gap-4">
-                <img
-                  src={assetUrl("/brand/mark.png")}
-                  alt=""
-                  width={72}
-                  height={72}
-                  className="h-11 w-11 shrink-0 object-contain md:h-12 md:w-12 lg:h-14 lg:w-14"
-                />
-                <div>
-                  <p className="font-display text-[0.68rem] font-semibold tracking-[0.34em] text-brand-gold md:text-xs">
-                    STEM Racing Spain — Temporada 2027
-                  </p>
-                  <p className="mt-1 font-display text-[clamp(1.5rem,2.8vw+0.6rem,2.85rem)] font-extrabold leading-none tracking-[0.06em] text-white">
-                    STEM Racing <span className="brand-text">Spain</span>
-                  </p>
-                </div>
-              </motion.div>
+              <motion.p
+                {...enter(reduceMotion, 0)}
+                className="font-display text-xs font-semibold tracking-[0.28em] text-brand-gold md:text-sm"
+              >
+                {ui.home.season}
+              </motion.p>
 
               <motion.h1
                 {...enter(reduceMotion, 0.1)}
-                className="mt-7 flex flex-col font-display text-[clamp(2.4rem,5.5vw+1rem,6.5rem)] font-extrabold leading-[0.92] tracking-[0.02em] text-white md:mt-9 md:flex-row md:flex-wrap md:gap-x-[0.32em]"
+                className="mt-5 flex flex-col font-display text-[clamp(2.4rem,5.5vw+1rem,6.5rem)] font-extrabold leading-[0.92] tracking-[0.02em] text-white md:mt-7 md:flex-row md:flex-wrap md:gap-x-[0.32em]"
               >
-                <span>Diseña.</span>
-                <span>Fabrica.</span>
-                <span className="brand-text">Compite.</span>
+                <span>{ui.home.design}</span>
+                <span>{ui.home.build}</span>
+                <span className="brand-text">{ui.home.race}</span>
               </motion.h1>
 
               <motion.p
                 {...enter(reduceMotion, 0.2)}
                 className="mt-5 max-w-lg text-base leading-relaxed text-white md:mt-6 md:text-lg"
               >
-                Diseña y fabrica un monoplaza a escala con tu equipo. Compite en pista y presenta tu proyecto ante el jurado.
+                {ui.home.lead}
               </motion.p>
 
               <motion.div
@@ -110,14 +121,14 @@ export function HomePage() {
                   to="/competicion/inscribete"
                   className="speed-shear btn-brand inline-flex items-center gap-2 px-7 py-3.5 text-sm font-bold tracking-[0.12em] transition-transform duration-200 hover:-translate-y-0.5 active:translate-y-0"
                 >
-                  Inscríbete
+                  {ui.home.ctaRegister}
                   <span aria-hidden>→</span>
                 </Link>
                 <Link
                   to="/competicion/desafio"
                   className="inline-flex items-center border border-white/25 px-6 py-3.5 text-sm font-semibold tracking-[0.12em] text-white transition-[transform,border-color,color] duration-200 hover:-translate-y-0.5 hover:border-brand-gold hover:text-brand-gold"
                 >
-                  Descubre el desafío
+                  {ui.home.ctaChallenge}
                 </Link>
               </motion.div>
             </div>
@@ -145,12 +156,21 @@ export function HomePage() {
                 <p className="font-display text-[clamp(1.6rem,3.2vw,2.75rem)] font-extrabold leading-none tracking-wide text-white">
                   {stat.value}
                 </p>
-                <p className="mt-1.5 font-display text-[0.65rem] tracking-[0.28em] text-brand-gold md:text-xs">
+                <p className="mt-1.5 font-display text-xs tracking-[0.22em] text-brand-gold md:text-sm">
                   {stat.label}
                 </p>
               </div>
             ))}
           </motion.div>
+
+          {!reduceMotion ? (
+            <p
+              className="pointer-events-none absolute bottom-3 left-1/2 z-20 -translate-x-1/2 font-display text-[0.65rem] tracking-[0.28em] text-white/55 md:bottom-4"
+              aria-hidden
+            >
+              <span className="inline-block animate-bounce">↓ {ui.home.explore}</span>
+            </p>
+          ) : null}
         </div>
       </section>
 
@@ -165,18 +185,18 @@ export function HomePage() {
         />
         <div className="absolute inset-0 bg-carbon-950/70" />
         <div className="edge relative flex min-h-[70vh] flex-col justify-end py-16 md:py-20">
-          <p className="font-display text-sm tracking-[0.28em] text-brand-gold">Temporada 2027</p>
+          <p className="font-display text-sm tracking-[0.28em] text-brand-gold">{ui.home.seasonEyebrow}</p>
           <h2 className="mt-3 max-w-3xl font-display text-4xl font-bold leading-none text-white md:text-6xl">
-            De las primeras pruebas a la final
+            {ui.home.seasonTitle}
           </h2>
           <SeasonTimeline />
-          <p className="mt-5 text-sm text-carbon-200">Sedes provisionales. Consulta las actualizaciones antes de viajar.</p>
+          <p className="mt-5 text-sm text-carbon-200">{ui.home.seasonNote}</p>
           <div className="mt-8">
             <Link
               to="/competicion/calendario"
               className="btn-brand inline-flex items-center px-6 py-3.5 text-sm font-bold tracking-wide transition-transform duration-200 hover:-translate-y-0.5"
             >
-              Consultar calendario
+              {ui.home.calendarCta}
             </Link>
           </div>
         </div>
@@ -185,36 +205,24 @@ export function HomePage() {
       <Questions />
 
       <section className="edge grid gap-8 py-20 md:grid-cols-2 md:gap-6 md:py-28">
-        <Link
+        <RotatingSpotlight
           to="/competicion/desafio"
-          className="group relative min-h-[320px] overflow-hidden border border-line"
-        >
-          <img
-            loading="lazy" src={assetUrl("/media/carreras.jpg")}
-            alt=""
-            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-carbon-950 via-carbon-950/40 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
-            <p className="font-display text-xs tracking-[0.25em] text-brand-magenta">Competición</p>
-            <h3 className="mt-2 font-display text-3xl font-bold text-white">El desafío</h3>
-          </div>
-        </Link>
-        <Link
+          eyebrow={ui.home.competition}
+          title={ui.home.challenge}
+          images={desafioImages}
+          intervalMs={4800}
+          eyebrowClassName="text-brand-magenta"
+        />
+        <RotatingSpotlight
           to="/media"
-          className="group relative min-h-[320px] overflow-hidden border border-line"
-        >
-          <img
-            loading="lazy" src={assetUrl("/media/finales-nacionales.jpg")}
-            alt=""
-            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-carbon-950 via-carbon-950/40 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
-            <p className="font-display text-xs tracking-[0.25em] text-brand-gold">Comunicación</p>
-            <h3 className="mt-2 font-display text-3xl font-bold text-white">Media</h3>
-          </div>
-        </Link>
+          eyebrow={ui.home.communication}
+          title={ui.home.media}
+          images={mediaImages}
+          intervalMs={5200}
+          offsetMs={2200}
+          eyebrowClassName="text-brand-gold"
+          objectPosition="center 30%"
+        />
       </section>
     </>
   );

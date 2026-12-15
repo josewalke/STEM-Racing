@@ -1,10 +1,11 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router";
 import { TrackBackdrop } from "../components/TrackBackdrop";
-import { embajadores } from "../data/content";
+import { useContent } from "../i18n/useContent";
 import "./embajadores.css";
 
 export function EmbajadoresPage() {
+  const { embajadores } = useContent();
   const dialog = useRef<HTMLDialogElement>(null);
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState(0);

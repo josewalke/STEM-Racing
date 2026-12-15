@@ -3,18 +3,39 @@ import { assetUrl } from "../lib/asset";
 
 export const stemRacingSpain = {
   title: "STEM Racing Spain",
+  heroHeadline: "Compite como una escudería",
   summary:
-    "La competición educativa que permite a estudiantes de 9 a 19 años competir con un monoplaza a escala como una escudería profesional de motorsport.",
+    "Equipos de 9 a 19 años diseñan, fabrican y hacen correr un monoplaza a escala propulsado por aire comprimido.",
   paragraphs: [
-    "STEM Racing Spain es la competición educativa que permite a estudiantes de entre 9 y 19 años competir con un monoplaza a escala a través de un desafío inspirado en el funcionamiento de una escudería profesional de motorsport.",
-    "Organizados en equipos de entre 3 y 6 integrantes, los participantes diseñan, fabrican y hacen competir un monoplaza a escala propulsado por aire comprimido.",
-    "Desarrollan un proyecto que va mucho más allá de la velocidad: ingeniería, diseño CAD, fabricación, marketing, comunicación, gestión empresarial, captación de patrocinios y presentación ante jurado que evaluará su trabajo en forma de portfolios y presentaciones. Todo mientras compiten en drag races (carreras de aceleración) contra otros equipos de su categoría.",
+    "Organizados en equipos de 3 a 6 integrantes, los participantes desarrollan un proyecto completo de escudería: ingeniería, diseño CAD, fabricación, marketing, comunicación, captación de patrocinios y presentación ante jurado.",
+    "En pista, compiten en drag races de aceleración contra otros equipos de su categoría. Fuera de pista, defienden portfolios técnicos y de empresa.",
+  ],
+  pillars: [
+    {
+      label: "01",
+      title: "Diseño e ingeniería",
+      body: "CAD, simulaciones y decisiones técnicas con criterio de motorsport.",
+    },
+    {
+      label: "02",
+      title: "Fabricación",
+      body: "Del archivo digital al monoplaza real, con centros y herramientas profesionales.",
+    },
+    {
+      label: "03",
+      title: "Escudería",
+      body: "Marketing, patrocinio, sostenibilidad y gestión de equipo.",
+    },
+    {
+      label: "04",
+      title: "Competición",
+      body: "Escrutinio, carreras, portfolios y presentación verbal ante jueces.",
+    },
   ],
   spain: [
-    "Fundación MADCUP es la entidad responsable de organizar y desarrollar STEM Racing en España, impulsando un proyecto que conecta el ámbito educativo con la industria, la innovación y el motorsport.",
-    "La organización a nivel mundial, con sede en UK, supervisa el desarrollo del proyecto en cada país y organiza las finales internacionales de STEM Racing, que coinciden con un Gran Premio de Fórmula 1.",
-    "STEM Racing Spain reúne a estudiantes que convierten su tiempo libre en experiencia y se preparan para convertirse en el talento más demandado por la industria. Muchos pasan por Fórmula Student en su etapa universitaria.",
-    "Con el programa STEM Racing, Fundación MADCUP busca fomentar los valores STEAM, transformando la percepción de la ingeniería en un emocionante entorno de aprendizaje y desarrollo personal.",
+    "Fundación MADCUP organiza STEM Racing en España y conecta educación, industria e innovación con el motorsport.",
+    "A nivel mundial, la organización con sede en UK supervisa cada país y celebra las finales internacionales junto a un Gran Premio de Fórmula 1.",
+    "Muchos participantes continúan después en Fórmula Student. El programa fomenta valores STEAM con herramientas profesionales desde edades tempranas.",
   ],
 };
 
@@ -25,7 +46,7 @@ export const desafio = {
   categories: [
     {
       title: "Primary Class",
-      body: "Para los más pequeños: pista de 20 m, fabricación en cartón y cartucho de propulsión de 4 g.",
+      body: "Orientada a los más pequeños (aprox. 5–11 años): pista de 20 m, fabricación en cartón y cartucho de propulsión de 4 g.",
     },
     {
       title: "Entry Class",
@@ -191,43 +212,93 @@ export const calendario = {
 export const software = {
   title: "Software",
   summary: "CAD, CFD y CAM recomendados por STEM Racing para diseñar, simular y fabricar el monoplaza.",
+  pipeline: [
+    { step: "01", label: "Diseñar", tool: "CAD" },
+    { step: "02", label: "Simular", tool: "CFD" },
+    { step: "03", label: "Fabricar", tool: "CAM" },
+  ],
   items: [
     {
-      title: "Fusion (CAD)",
-      body: "Recomendado para diseñar el modelo del monoplaza. La licencia de estudiante cubre lo necesario para el proyecto.",
+      phase: "CAD",
+      step: "01",
+      title: "Fusion",
+      subtitle: "Diseño del monoplaza",
+      body: "La herramienta recomendada para modelar el coche. Con la licencia de estudiante tienes lo necesario para el proyecto de temporada.",
       href: "https://www.autodesk.com/education/edu-software/overview",
       cta: "Descargar Fusion para estudiantes",
+      image: assetUrl("/media/software/fusion-cad.jpg"),
+      vendor: "Autodesk",
     },
     {
-      title: "Ansys Discovery (CFD)",
-      body: "Análisis de flujo de aire de forma sencilla. Ideal con poca experiencia en simulaciones. Incluido en Ansys Student.",
+      phase: "CFD",
+      step: "02",
+      title: "Ansys Discovery",
+      subtitle: "Flujo de aire, nivel inicial",
+      body: "Simulación de aerodinámica de forma visual e inmediata. Ideal si el equipo empieza con CFD. Incluido en Ansys Student.",
       href: "https://www.ansys.com/academic/students",
       cta: "Descargar Ansys Student",
+      image: assetUrl("/media/software/ansys-discovery.jpg"),
+      vendor: "Ansys",
     },
     {
-      title: "Ansys Fluent (CFD)",
-      body: "Más control y fiabilidad para usuarios avanzados. También incluido en Ansys Student.",
+      phase: "CFD",
+      step: "02",
+      title: "Ansys Fluent",
+      subtitle: "Flujo de aire, nivel avanzado",
+      body: "Más control y precisión para equipos con experiencia en simulación. También incluido en Ansys Student.",
       href: "https://www.ansys.com/academic/students",
       cta: "Descargar Ansys Student",
+      image: assetUrl("/media/software/ansys-fluent.jpg"),
+      vendor: "Ansys",
     },
     {
-      title: "Fusion (CAM)",
-      body: "Programación y exportación de operaciones de fresado CNC. Especialmente útil si ya usas Fusion como CAD.",
+      phase: "CAM",
+      step: "03",
+      title: "Fusion",
+      subtitle: "Fresado CNC",
+      body: "Programa y exporta operaciones de mecanizado. Especialmente útil si ya diseñas el monoplaza en Fusion.",
       href: "https://www.autodesk.com/education/edu-software/overview",
       cta: "Descargar Fusion para estudiantes",
+      image: assetUrl("/media/software/fusion-cam.jpg"),
+      vendor: "Autodesk",
     },
   ],
 };
 
 export const material = {
   title: "Material",
-  summary: "Los materiales de STEM Racing los fabrica Denford Ltd. MADCUP es el distribuidor oficial en España.",
+  summary: "Pista, propulsión y componentes oficiales. Fabricados por Denford Ltd y distribuidos en España por MADCUP.",
+  heroHeadline: "Todo lo que necesita tu escudería",
   paragraphs: [
-    "Cualquier pedido directo a la web de Denford será redirigido a MADCUP.",
-    "Para información sobre la compra de materiales, contacta a tienda@madcup.es.",
+    "Los materiales de STEM Racing los fabrica Denford Ltd. Fundación MADCUP es el distribuidor oficial en España.",
+    "Cualquier pedido hecho en la web de Denford se redirige a MADCUP. Para precios, plazos o pedidos de equipo, escribe a tienda@madcup.es.",
+  ],
+  points: [
+    {
+      label: "01",
+      title: "Fabricante oficial",
+      body: "Denford Ltd produce el material homologado de la competición STEM Racing.",
+    },
+    {
+      label: "02",
+      title: "Distribución en España",
+      body: "MADCUP gestiona pedidos, envíos y soporte comercial en territorio nacional.",
+    },
+    {
+      label: "03",
+      title: "Pedido canalizado",
+      body: "Si compras en denford.com, el pedido acaba en MADCUP. Un solo interlocutor.",
+    },
+  ],
+  nextSteps: [
+    { label: "Consultar reglamentos", href: "/competicion/descargas", hint: "Piezas y dimensiones" },
+    { label: "Centros de fabricación", href: "/centros-de-fabricacion", hint: "CNC y fresado" },
+    { label: "Software de diseño", href: "/software", hint: "CAD · CFD · CAM" },
   ],
   shop: "https://tienda.fundacionmadcup.org",
+  shopLabel: "Tienda STEM Racing",
   email: "mailto:tienda@madcup.es?subject=Stem%20Racing%20Spain.%20Compra%20de%20materiales",
+  emailLabel: "tienda@madcup.es",
 };
 
 export const centros = {
@@ -391,10 +462,20 @@ export const academy = {
 
 export const contacto = {
   title: "Contacto",
-  summary: "Habla con el equipo de STEM Racing Spain.",
+  summary: "Habla con el equipo de STEM Racing Spain. Respondemos en un plazo orientativo de 2–3 días laborables.",
   email: "contacto@stemracing.es",
   phone: "(+34) 647 93 45 97",
   phoneHref: "tel:+34647934597",
+  responseTime: "2–3 días laborables",
+  motives: [
+    { value: "participar", label: "Quiero participar" },
+    { value: "docente", label: "Soy docente" },
+    { value: "centro", label: "Quiero inscribir a mi centro" },
+    { value: "patrocinio", label: "Quiero ser patrocinador" },
+    { value: "presupuesto", label: "Necesito un presupuesto" },
+    { value: "incidencia", label: "Tengo una incidencia" },
+    { value: "otros", label: "Otros" },
+  ],
   social: [
     { label: "Instagram", href: "https://www.instagram.com/stemracingspain" },
     { label: "TikTok", href: "https://www.tiktok.com/@stemracingspain" },
@@ -410,7 +491,56 @@ export const contacto = {
 
 export const inscribete = {
   title: "Inscríbete",
-  summary: "Cada estudiante y cada responsable necesita su propia cuenta para participar en la temporada 2026–27.",
+  summary: "Temporada 2026–27. Cada estudiante y cada responsable necesita su propia cuenta para participar.",
   portal: "https://app.stemracing.es/",
   infoHref: "https://tienda.fundacionmadcup.org/preinscripcion/",
+  steps: [
+    {
+      step: "01",
+      title: "Crea tu cuenta gratuita",
+      body: "El alta individual es el primer paso. Puedes registrarte aunque aún no tengas equipo.",
+    },
+    {
+      step: "02",
+      title: "Forma tu escudería",
+      body: "Reúne de 3 a 6 integrantes y repartid diseño, fabricación, marketing y presentación.",
+    },
+    {
+      step: "03",
+      title: "El responsable inscribe el equipo",
+      body: "La persona adulta responsable formaliza la escudería y gestiona a los integrantes en la plataforma.",
+    },
+    {
+      step: "04",
+      title: "Prepara el monoplaza y compite",
+      body: "Diseña, fabrica, entrena y llega a las pruebas de tu categoría con el material y el reglamento listos.",
+    },
+  ],
+  costs: [
+    {
+      title: "Cuenta individual",
+      body: "Crear tu cuenta en la plataforma es gratuito.",
+      status: "Incluido",
+    },
+    {
+      title: "Inscripción del equipo",
+      body: "Tarifa por escudería y categoría. Confirma el importe vigente con la organización.",
+      status: "Consultar",
+    },
+    {
+      title: "Materiales oficiales",
+      body: "Componentes y kit Denford a través de la tienda MADCUP / STEM Racing.",
+      status: "Presupuesto",
+    },
+    {
+      title: "Desplazamientos y logística",
+      body: "Viajes a regionales o nacionales: varían según sede y calendario.",
+      status: "Variable",
+    },
+    {
+      title: "Patrocinios",
+      body: "Los equipos pueden captar apoyo de empresas y centros para cubrir parte del coste.",
+      status: "Opcional",
+    },
+  ],
 };
